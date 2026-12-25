@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: Donetick 的 TOS 认证网关、访问审计与 webhook 事件入口；把家务/列表/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: Donetick 的 TOS 认证网关、访问审计与 webhook 事件入口；把家务/列表/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: TOS-authenticated gateway, access audit and webhook event bridge for Donetick. Normalizes chore, list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: TOS-authenticated gateway, access audit and webhook event bridge for Donetick. Normalizes chore, list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: TOS-authenticated gateway, access audit and webhook event bridge for Donetick. Normalizes chore, list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: TOS-authenticated gateway, access audit and webhook event bridge for Donetick. Normalizes chore, list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: TOS-authenticated gateway, access audit and webhook event bridge for Donetick. Normalizes chore, list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: TOS-authenticated gateway, access audit and webhook event bridge for Donetick. Normalizes chore, list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: Donetick 的 TOS 认证网关、访问审计与 webhook 事件入口；把家务/列表/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: Donetick 的 TOS 认证网关、访问审计与 webhook 事件入口；把家务/列表/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: TOS-authenticated gateway, access audit and webhook event bridge for Donetick. Normalizes chore, list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: TOS-authenticated gateway, access audit and webhook event bridge for Donetick. Normalizes chore, list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: TOS-authenticated gateway, access audit and webhook event bridge for Donetick. Normalizes chore, list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: TOS-authenticated gateway, access audit and webhook event bridge for Donetick. Normalizes chore, list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: TOS-authenticated gateway, access audit and webhook event bridge for Donetick. Normalizes chore, list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: TOS-authenticated gateway, access audit and webhook event bridge for Donetick. Normalizes chore, list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: TOS-authenticated gateway, access audit and webhook event bridge for Donetick. Normalizes chore, list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: TOS-authenticated gateway, access audit and webhook event bridge for Donetick. Normalizes chore, list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: TOS-authenticated gateway, access audit and webhook event bridge for Donetick. Normalizes chore, list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: TOS-authenticated gateway, access audit and webhook event bridge for Donetick. Normalizes chore, list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: TOS-authenticated gateway, access audit and webhook event bridge for Donetick. Normalizes chore, list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: TOS-authenticated gateway, access audit and webhook event bridge for Donetick. Normalizes chore, list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: TOS-authenticated gateway, access audit and webhook event bridge for Donetick. Normalizes chore, list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: TOS-authenticated gateway, access audit and webhook event bridge for Donetick. Normalizes chore, list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: TOS-authenticated gateway, access audit and webhook event bridge for Donetick. Normalizes chore, list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "Donetick Chore Hub"
+auth = "Awa"
+descript = "Donetick Chore Hub: TOS-authenticated gateway, access audit and webhook event bridge for Donetick. Normalizes chore, list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/donetick-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
